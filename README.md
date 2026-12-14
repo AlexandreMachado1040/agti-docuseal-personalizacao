@@ -8,8 +8,8 @@ versão modificada pela rede tem direito ao código das modificações.
 
 ## Base
 
-- DocuSeal **3.4.2** (imagem oficial `docuseal/docuseal:3.4.2`), código-fonte em
-  <https://github.com/docusealco/docuseal/tree/3.4.2>.
+- DocuSeal **3.4.3** (imagem oficial `docuseal/docuseal:3.4.3`), código-fonte em
+  <https://github.com/docusealco/docuseal/tree/3.4.3>.
 - Nenhum outro arquivo do DocuSeal foi alterado. Os textos dos e-mails (convite, lembrete, cópia) foram ajustados pelo painel do DocuSeal, não pelo código. Os arquivos abaixo substituem os originais
   de mesmo caminho dentro da imagem, montados como volumes somente leitura.
 
