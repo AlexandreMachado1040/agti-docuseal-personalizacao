@@ -23,7 +23,7 @@ versão modificada pela rede tem direito ao código das modificações.
 | `app/views/submitter_mailer/otp_verification_email.html.erb` | Código de verificação em destaque; mesmo conteúdo do original |
 | `config/initializers/agti_audit_trail_logo.rb`, `vendor/agti/agti-logo-pdf.png` | Logo da agti no cabeçalho do relatório de auditoria (PDF) |
 | `config/initializers/agti_tamanho_assinatura.rb` | Tamanho padrão das assinaturas (modelos e auditoria) e auditoria sem a seção "Log de eventos" |
-| `app/views/shared/_logo.html.erb`, `app/views/shared/_title.html.erb` | Logo da agti no topo do painel e nas telas internas, com "com DocuSeal" ao lado (atribuição) |
+| `app/views/shared/_logo.html.erb`, `app/views/shared/_title.html.erb` | Logo da agti no topo do painel e nas telas internas, (a atribuição segue no título da aba, no link do DocuSeal nas Configurações e no "Powered by DocuSeal" das telas de assinatura) |
 | `public/agti-logo.svg`, `public/agti-logo.png` | Arquivos da logo (marca registrada da agti; ver abaixo) |
 
 ## Atribuição
