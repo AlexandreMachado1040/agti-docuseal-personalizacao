@@ -26,6 +26,7 @@ versão modificada pela rede tem direito ao código das modificações.
 | `app/views/shared/_logo.html.erb`, `app/views/shared/_title.html.erb` | Logo da agti no topo do painel e nas telas internas, (a atribuição segue no título da aba, no link do DocuSeal nas Configurações e no "Powered by DocuSeal" das telas de assinatura) |
 | `public/agti/tema.css`, `public/agti/fonts/`, `app/views/layouts/_head_tags.html.erb` | Cores, fonte (Poppins) e estilo dos botões da agti, só por CSS |
 | `public/agti/icones/` | Ícone da agti na aba do navegador (montado sobre os favicons originais) |
+| `app/views/profile/index.html.erb` | Foto do usuário ao lado do título do Perfil, se houver `public/perfil/<id>.jpg` (as fotos não fazem parte deste repositório) |
 | `public/agti-logo.svg`, `public/agti-logo.png` | Arquivos da logo (marca registrada da agti; ver abaixo) |
 
 ## Atribuição

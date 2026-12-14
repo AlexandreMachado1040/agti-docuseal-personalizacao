@@ -9,3 +9,11 @@
 <%# agti: cores, fonte e ícone da agti (public/agti/tema.css). %>
 <link rel="stylesheet" href="/agti/tema.css">
 <link rel="icon" type="image/svg+xml" href="/agti/icones/favicon.svg">
+<%# agti: foto no círculo do canto superior direito, para quem tem foto em public/perfil/<id>.jpg (fora da internet; só via túnel SSH). %>
+<% foto_usuario = respond_to?(:current_user) && current_user && Rails.root.join("public/perfil/#{current_user.id}.jpg").exist? %>
+<% if foto_usuario %>
+  <style>
+    nav .dropdown.dropdown-end > label[tabindex] { background: url("/perfil/<%= current_user.id %>.jpg") center / cover no-repeat; width: 2.5rem; height: 2.5rem; padding: 0; }
+    nav .dropdown.dropdown-end > label[tabindex] > span { visibility: hidden; }
+  </style>
+<% end %>
