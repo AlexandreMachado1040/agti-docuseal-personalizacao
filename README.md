@@ -21,6 +21,7 @@ versão modificada pela rede tem direito ao código das modificações.
 | `app/views/start_form/_docuseal_logo.html.erb` | Logo da agti no topo da tela de início e de verificação |
 | `app/views/layouts/mailer.html.erb` | Layout dos e-mails com a identidade da agti (logo, cartão, botão, rodapé com dados da empresa) |
 | `app/views/submitter_mailer/otp_verification_email.html.erb` | Código de verificação em destaque; mesmo conteúdo do original |
+| `config/initializers/agti_audit_trail_logo.rb`, `vendor/agti/agti-logo-pdf.png` | Logo da agti no cabeçalho do relatório de auditoria (PDF) |
 | `public/agti-logo.svg`, `public/agti-logo.png` | Arquivos da logo (marca registrada da agti; ver abaixo) |
 
 ## Atribuição
