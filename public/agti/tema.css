@@ -1,0 +1,44 @@
+/* agti: identidade visual aplicada às telas do DocuSeal (painel e assinatura).
+   Só troca cores, fonte e o estilo dos botões; a estrutura das telas é a original.
+   O seletor html[data-theme] vence o :root do tema original sem depender da ordem. */
+
+@font-face { font-family: "Poppins"; font-weight: 400; font-style: normal; font-display: swap; src: url("/agti/fonts/Poppins-Regular.ttf") format("truetype"); }
+@font-face { font-family: "Poppins"; font-weight: 500; font-style: normal; font-display: swap; src: url("/agti/fonts/Poppins-Medium.ttf") format("truetype"); }
+@font-face { font-family: "Poppins"; font-weight: 600; font-style: normal; font-display: swap; src: url("/agti/fonts/Poppins-600.ttf") format("truetype"); }
+@font-face { font-family: "Poppins"; font-weight: 700; font-style: normal; font-display: swap; src: url("/agti/fonts/Poppins-700.ttf") format("truetype"); }
+
+html[data-theme="docuseal"] {
+  /* fundos: branco frio, em vez do bege original */
+  --b1: 220 25% 98%;
+  --b2: 220 20% 95%;
+  --b3: 220 16% 90%;
+  --bc: 216 17% 12%;          /* texto: o grafite da logo (#111418) */
+
+  /* botões principais: o azul da agti (#1a56c4) */
+  --n: 219 77% 44%;
+  --nf: 219 77% 36%;
+  --nc: 0 0% 100%;
+
+  /* realces suaves em azul */
+  --p: 219 70% 94%;
+  --pf: 219 60% 88%;
+  --pc: 219 77% 30%;
+
+  /* detalhe: o ciano da logo (#0fa3c4) */
+  --s: 191 70% 88%;
+  --sf: 191 70% 78%;
+  --sc: 191 86% 20%;
+  --a: 191 86% 41%;
+  --af: 191 86% 34%;
+  --ac: 0 0% 100%;
+
+  --btn-text-case: none;
+  --rounded-btn: 0.75rem;
+  --rounded-box: 1rem;
+}
+
+html[data-theme="docuseal"] body {
+  font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+}
+
+html[data-theme="docuseal"] .btn { letter-spacing: 0; font-weight: 600; }

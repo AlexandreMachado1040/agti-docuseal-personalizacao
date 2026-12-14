@@ -1,0 +1,11 @@
+<title>
+  <%= turbo_native_app? ? content_for(:native_title) : (content_for(:html_title) || (signed_in? ? 'DocuSeal' : 'DocuSeal | Open Source Document Signing')) %>
+</title>
+<%= render 'shared/meta' %>
+<% if turbo_native_app? %>
+  <meta name="turbo-cache-control" content="no-preview">
+  <%= render 'layouts/native_styles' %>
+<% end %>
+<%# agti: cores, fonte e ícone da agti (public/agti/tema.css). %>
+<link rel="stylesheet" href="/agti/tema.css">
+<link rel="icon" type="image/svg+xml" href="/agti/icones/favicon.svg">
