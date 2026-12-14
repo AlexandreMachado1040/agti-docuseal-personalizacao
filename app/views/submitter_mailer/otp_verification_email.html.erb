@@ -1,0 +1,5 @@
+<%# agti: código de verificação em destaque. Mesmo conteúdo do original, só a apresentação mudou. %>
+<p><%= t('your_verification_code_to_access_the_name', name: @submitter.submission.name || @submitter.submission.template&.name) %></p>
+<p style="margin: 8px 0 24px 0;"><span style="display: inline-block; font-family: 'Courier New', monospace; font-size: 32px; font-weight: 700; letter-spacing: 8px; color: #111418; background: #eef3fc; border-radius: 8px; padding: 12px 20px;"><%= @otp_code %></span></p>
+<p>O código vale por 10 minutos. Não o compartilhe com ninguém.</p>
+<p><%= t('please_reply_to_this_email_if_you_didnt_request_this') %></p>

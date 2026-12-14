@@ -1,16 +1,45 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
   <head>
     <title></title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <style></style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <%# agti: layout dos e-mails com a identidade da agti. A atribuição do DocuSeal no rodapé é mantida (AGPL §7(b)). %>
+    <style>
+      body { margin: 0; padding: 0; background: #f3f4f6; }
+      .agti-conteudo p { margin: 0 0 16px 0; }
+      .agti-conteudo a { display: inline-block; background: #1a56c4; color: #ffffff !important; text-decoration: none; font-weight: 600; padding: 13px 26px; border-radius: 8px; }
+      .agti-conteudo b, .agti-conteudo strong { color: #111418; }
+      .agti-rodape a { color: #6b7280 !important; }
+      @media (max-width: 600px) { .agti-cartao { padding: 28px 22px !important; } }
+    </style>
   </head>
-  <body dir="<%= TextUtils.rtl?(yield) ? 'rtl' : 'auto' %>">
-    <%# agti: logo da agti no topo dos e-mails. A atribuição do DocuSeal abaixo é mantida (AGPL §7(b)). %>
-    <div style="margin: 0 0 20px 0;">
-      <a href="https://agti.com.br"><img src="https://assinar.agti-consultoria.com.br/agti-logo.png" alt="agti ConsultorIA" width="96" style="display: block; width: 96px; height: auto; border: 0;"></a>
-    </div>
-    <%= yield %>
-    <%= render partial: 'shared/mailer_attribution' %>
+  <body dir="<%= TextUtils.rtl?(yield) ? 'rtl' : 'auto' %>" style="margin: 0; padding: 0; background: #f3f4f6;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background: #f3f4f6;">
+      <tr>
+        <td align="center" style="padding: 32px 12px;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width: 560px;">
+            <tr>
+              <td class="agti-cartao" style="background: #ffffff; border-radius: 12px; border-top: 4px solid #1a56c4; padding: 36px 40px; font-family: Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.6; color: #374151;">
+                <a href="https://agti.com.br" style="display: inline-block; background: none; padding: 0;"><img src="https://assinar.agti-consultoria.com.br/agti-logo.png" alt="agti ConsultorIA" width="88" style="display: block; width: 88px; height: auto; border: 0;"></a>
+                <div style="height: 28px; line-height: 28px;">&nbsp;</div>
+                <div class="agti-conteudo">
+                  <%= yield %>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="agti-rodape" style="padding: 22px 16px 0 16px; font-family: Helvetica, Arial, sans-serif; font-size: 12px; line-height: 1.6; color: #6b7280; text-align: center;">
+                <strong style="color: #374151;">AGTI Consultoria Serviços Tecnológicos Ltda</strong><br>
+                CNPJ 57.710.046/0001-11<br>
+                R. Benício de Oliveira Lima, 339, Sala A, João Pessoa/PB<br>
+                <a href="https://agti.com.br" style="color: #6b7280;">agti.com.br</a>
+                <div style="padding-top: 6px;"><%= render partial: 'shared/mailer_attribution' %></div>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
   </body>
 </html>

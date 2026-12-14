@@ -10,7 +10,7 @@ versão modificada pela rede tem direito ao código das modificações.
 
 - DocuSeal **3.4.2** (imagem oficial `docuseal/docuseal:3.4.2`), código-fonte em
   <https://github.com/docusealco/docuseal/tree/3.4.2>.
-- Nenhum outro arquivo do DocuSeal foi alterado. Os arquivos abaixo substituem os originais
+- Nenhum outro arquivo do DocuSeal foi alterado. Os textos dos e-mails (convite, lembrete, cópia) foram ajustados pelo painel do DocuSeal, não pelo código. Os arquivos abaixo substituem os originais
   de mesmo caminho dentro da imagem, montados como volumes somente leitura.
 
 ## Arquivos modificados
@@ -19,7 +19,8 @@ versão modificada pela rede tem direito ao código das modificações.
 |---|---|
 | `app/views/submit_form/_docuseal_logo.html.erb` | Logo da agti no topo da página de assinatura |
 | `app/views/start_form/_docuseal_logo.html.erb` | Logo da agti no topo da tela de início e de verificação |
-| `app/views/layouts/mailer.html.erb` | Logo da agti no topo dos e-mails |
+| `app/views/layouts/mailer.html.erb` | Layout dos e-mails com a identidade da agti (logo, cartão, botão, rodapé com dados da empresa) |
+| `app/views/submitter_mailer/otp_verification_email.html.erb` | Código de verificação em destaque; mesmo conteúdo do original |
 | `public/agti-logo.svg`, `public/agti-logo.png` | Arquivos da logo (marca registrada da agti; ver abaixo) |
 
 ## Atribuição
