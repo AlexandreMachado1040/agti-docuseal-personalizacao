@@ -1,0 +1,37 @@
+# agti-docuseal-personalizacao
+
+Personalização visual do [DocuSeal](https://github.com/docusealco/docuseal) usado pela
+agtiConsultorIA em `assinar.agti-consultoria.com.br`.
+
+Este repositório existe para cumprir a **GNU AGPL v3** (seção 13): quem interage com a
+versão modificada pela rede tem direito ao código das modificações.
+
+## Base
+
+- DocuSeal **3.4.2** (imagem oficial `docuseal/docuseal:3.4.2`), código-fonte em
+  <https://github.com/docusealco/docuseal/tree/3.4.2>.
+- Nenhum outro arquivo do DocuSeal foi alterado. Os arquivos abaixo substituem os originais
+  de mesmo caminho dentro da imagem, montados como volumes somente leitura.
+
+## Arquivos modificados
+
+| Arquivo | Mudança |
+|---|---|
+| `app/views/submit_form/_docuseal_logo.html.erb` | Logo da agti no topo da página de assinatura |
+| `app/views/start_form/_docuseal_logo.html.erb` | Logo da agti no topo da tela de início e de verificação |
+| `app/views/layouts/mailer.html.erb` | Logo da agti no topo dos e-mails |
+| `public/agti-logo.svg`, `public/agti-logo.png` | Arquivos da logo (marca registrada da agti; ver abaixo) |
+
+## Atribuição
+
+Conforme os termos adicionais da licença (`LICENSE_ADDITIONAL_TERMS`, seção 7(b) da AGPL),
+a atribuição original do DocuSeal ("Powered by DocuSeal" nas telas e a linha de atribuição
+nos e-mails) **foi mantida**.
+
+## Licença
+
+O código das telas é distribuído sob a GNU AGPL v3, como o DocuSeal (`LICENSE`), com os
+termos adicionais em `LICENSE_ADDITIONAL_TERMS`.
+
+As logos em `public/` são marca da AGTI Consultoria Serviços Tecnológicos Ltda e não são
+licenciadas para uso por terceiros.

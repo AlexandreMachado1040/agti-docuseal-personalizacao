@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <style></style>
+  </head>
+  <body dir="<%= TextUtils.rtl?(yield) ? 'rtl' : 'auto' %>">
+    <%# agti: logo da agti no topo dos e-mails. A atribuição do DocuSeal abaixo é mantida (AGPL §7(b)). %>
+    <div style="margin: 0 0 20px 0;">
+      <a href="https://agti.com.br"><img src="https://assinar.agti-consultoria.com.br/agti-logo.png" alt="agti ConsultorIA" width="96" style="display: block; width: 96px; height: auto; border: 0;"></a>
+    </div>
+    <%= yield %>
+    <%= render partial: 'shared/mailer_attribution' %>
+  </body>
+</html>
