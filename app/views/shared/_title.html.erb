@@ -1,2 +1,5 @@
-<%# agti: logo da agti no topo do painel. A atribuição ao DocuSeal (LICENSE_ADDITIONAL_TERMS §7(b)) segue no nome da aba do navegador, no link do DocuSeal no GitHub nas Configurações e no "Powered by DocuSeal" das telas de assinatura. %>
-<%= render 'shared/logo', height: 40 %>
+<%# agti: marca "agtiSign" (ícone "a" com o ponto azul + nome, tudo junto), usada no topo do painel, na página de assinatura, na página do documento e nas telas de aviso. compacto: true esconde o nome no celular. A atribuição ao DocuSeal (LICENSE_ADDITIONAL_TERMS §7(b)) segue no nome da aba do navegador, no link do DocuSeal no GitHub nas Configurações e no "Powered by DocuSeal" das telas de assinatura. %>
+<span style="display: inline-flex; align-items: center; gap: 10px;">
+  <img src="/agti/icones/favicon.svg" alt="agti" width="36" height="36" style="width: 36px; height: 36px; border-radius: 9px;">
+  <span class="<%= 'hidden md:inline' if local_assigns[:compacto] %>" style="font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap;">agtiSign</span>
+</span>
