@@ -1,3 +1,3 @@
-<%# agti: logo da agti no lugar do ícone do DocuSeal nas telas do painel. A atribuição "DocuSeal" segue ao lado da logo no topo (shared/_title) e no rodapé das telas de assinatura. %>
+<%# agti: símbolo da agti (o "a" com o ponto azul) no lugar do ícone do DocuSeal nas telas do painel. A atribuição "DocuSeal" segue ao lado da logo no topo (shared/_title) e no rodapé das telas de assinatura. %>
 <% h = local_assigns.fetch(:height, '37').to_s.delete_suffix('px').to_i %>
-<img src="/agti-logo.svg" alt="agti ConsultorIA" class="<%= local_assigns[:class] %>" height="<%= h %>" style="height: <%= h %>px; width: auto; display: inline-block;">
+<img src="/agti/simbolo-a.svg" alt="agti ConsultorIA" class="<%= local_assigns[:class] %>" height="<%= h %>" style="height: <%= h %>px; width: auto; display: inline-block;">
